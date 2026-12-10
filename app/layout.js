@@ -3,30 +3,64 @@ import "./globals.css";
 import Script from "next/script";
 
 export const metadata = {
-  title: "Party Event - Discover Parties, Concerts & Events",
+  applicationName: "PartyEvent",
+
+  title: {
+    default: "PartyEvent - Discover Parties, Concerts & Events",
+    template: "%s | PartyEvent",
+  },
+
   description:
-    "Discover parties, concerts, festivals, nightlife and events across the USA with Party Event.",
-  metadataBase: new URL("https://vybe1-r4pb.vercel.app"),
+    "Discover parties, concerts, festivals, nightlife and exciting events across the USA with PartyEvent.",
+
+  metadataBase: new URL("https://partyeventsss.vercel.app"),
+
+  alternates: {
+    canonical: "/",
+  },
+
   verification: {
     google: "5XNdQ9NcdgN5Mma5RxPuia11Ie0O74WTHZqgp6VchP8",
   },
+
   openGraph: {
-    title: "Party Event - Discover Parties, Concerts & Events",
+    title: "PartyEvent - Discover Parties, Concerts & Events",
     description:
-      "Discover parties, concerts, festivals, nightlife and events across the USA with Party Event.",
-    url: "https://vybe1-r4pb.vercel.app",
-    siteName: "Party Event",
+      "Discover parties, concerts, festivals, nightlife and events across the USA with PartyEvent.",
+    url: "https://partyeventsss.vercel.app/",
+    siteName: "PartyEvent",
     type: "website",
+  },
+
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/icon.png",
   },
 };
 
 export default function RootLayout({ children }) {
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "PartyEvent",
+    alternateName: ["Party Event"],
+    url: "https://partyeventsss.vercel.app/",
+  };
+
   return (
     <html lang="en">
       <head>
         <meta
           name="google-adsense-account"
           content="ca-pub-3487784116450230"
+        />
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema),
+          }}
         />
       </head>
 
