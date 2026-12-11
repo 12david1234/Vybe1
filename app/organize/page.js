@@ -270,15 +270,17 @@ export default function OrganizePage() {
           dedupe: "1"
         });
 
-        const response = await fetch(
-          `/api/locations?${params.toString()}`
-          {
-            signal: controller.signal,
-            headers: {
-              Accept: "application/json"
-            }
-          }
-        );
+        
+const response = await fetch(
+  `/api/locations?${params.toString()}`,
+  {
+    signal: controller.signal,
+    headers: {
+      Accept: "application/json"
+    }
+  }
+);
+
 
         if (!response.ok) {
           throw new Error(`Location search failed (${response.status}).`);
