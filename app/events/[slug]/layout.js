@@ -1,7 +1,7 @@
 
 import { createClient } from "@supabase/supabase-js";
 
-const SITE_URL = "https://vybe1-r4pb.vercel.app";
+ const SITE_URL = "https://partyeventsss.vercel.app";
 
 export async function generateMetadata({ params }) {
   try {
