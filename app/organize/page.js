@@ -271,7 +271,7 @@ export default function OrganizePage() {
         });
 
         const response = await fetch(
-          `https://photon.komoot.io/api/?${params.toString()}`,
+          `/api/locations?${params.toString()}`
           {
             signal: controller.signal,
             headers: {
