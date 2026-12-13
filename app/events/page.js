@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useEffect, useState } from "ract";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { supabaseBrowser as supabase } from "../../lib/supabase";
 
