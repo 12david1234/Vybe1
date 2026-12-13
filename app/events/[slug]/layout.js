@@ -12,8 +12,8 @@ export async function generateMetadata({ params }) {
 
     if (!supabaseUrl || !supabaseKey || !slug) {
       return {
-        title: "Discover Events | Party Event",
-        description: "Discover parties, concerts and events on Party Event.",
+        title: "Discover Events | PartyEvent",
+        description: "Discover parties, concerts and events on PartyEvent.",
       };
     }
 
@@ -33,12 +33,12 @@ export async function generateMetadata({ params }) {
 
     if (error || !event) {
       return {
-        title: "Event | Party Event",
-        description: "Discover events on Party Event.",
+        title: "Event | PartyEvent",
+        description: "Discover events on PartyEvent.",
       };
     }
 
-    const title = `${event.title || "Event"} | Party Event`;
+    const title = `${event.title || "Event"} | PartyEvent`;
 
     const description = [
       event.description,
@@ -49,7 +49,7 @@ export async function generateMetadata({ params }) {
       .join(" — ")
       .replace(/\s+/g, " ")
       .slice(0, 160) ||
-      `Discover ${event.title || "this event"} on Party Event.`;
+      `Discover ${event.title || "this event"} on PartyEvent.`;
 
     const url = `${SITE_URL}/events/${encodeURIComponent(event.slug || slug)}`;
 
@@ -63,7 +63,7 @@ export async function generateMetadata({ params }) {
         title,
         description,
         url,
-        siteName: "Party Event",
+        siteName: "PartyEvent",
         type: "website",
         ...(event.image_url ? { images: [event.image_url] } : {}),
       },
@@ -82,8 +82,8 @@ export async function generateMetadata({ params }) {
     console.error("Event metadata error:", error);
 
     return {
-      title: "Discover Events | Party Event",
-      description: "Discover parties, concerts and events on Party Event.",
+      title: "Discover Events | PartyEvent",
+      description: "Discover parties, concerts and events on PartyEvent.",
     };
   }
 }
