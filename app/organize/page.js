@@ -749,8 +749,8 @@ const response = await fetch(
             onClick={() => router.push("/")}
             className="shrink-0 text-2xl font-black tracking-tight text-violet-700"
           >
-            VYBE<span className="text-pink-500">.</span>
-          </button>
+PartyEvent<span className="text-pink-500">.</span>
+              </button>
 
           <nav className="ml-2 hidden items-center gap-5 text-xs font-bold text-slate-600 md:flex">
             <Link href="/">Home</Link>
