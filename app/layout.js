@@ -44,7 +44,7 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "PartyEvent",
-    alternateName: ["Party Event"],
+    alternateName: ["PartyEvent"],
     url: "https://partyeventsss.vercel.app/",
   };
 
