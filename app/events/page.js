@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState } from "ract";
 import Link from "next/link";
 import { supabaseBrowser as supabase } from "../../lib/supabase";
 
@@ -57,7 +57,7 @@ export default function EventsPage() {
       <div className="mx-auto max-w-6xl">
         <header className="mb-8 flex flex-wrap items-center justify-between gap-4">
           <Link href="/" className="text-3xl font-black text-violet-700">
-            VYBE<span className="text-pink-500">.</span>
+            PartyEvent<span className="text-pink-500">.</span>
           </Link>
           <Link
             href="/organize"
