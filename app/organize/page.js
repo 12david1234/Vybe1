@@ -464,7 +464,7 @@ const response = await fetch(
     );
 
     if (isAirlineEvent) {
-      setError("Airline and aviation-related events are not allowed on VYBE.");
+      setError("Airline and aviation-related events are not allowed on PartyEvent.");
       setSection("details");
       return;
     }
