@@ -1406,7 +1406,7 @@ PartyEvent<span className="text-pink-500">.</span>
             </div>
 
             <p className="mt-3 text-center text-xs text-slate-400">
-              VYBE · Make your next event happen
+              PartyEvent · Make your next event happen
             </p>
           </div>
         </form>
