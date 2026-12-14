@@ -41,12 +41,15 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   const websiteSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: "PartyEvent",
-    alternateName: ["PartyEvent"],
-    url: "https://partyeventsss.vercel.app/",
-  };
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PartyEvent",
+  "alternateName": [
+    "Party Event",
+    "partyeventsss.vercel.app"
+  ],
+  "url": "https://partyeventsss.vercel.app/"
+};
 
   return (
     <html lang="en">
