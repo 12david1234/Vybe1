@@ -1,7 +1,7 @@
 
 import "./globals.css";
 import Script from "next/script";
-
+import Footer from "@/components/Footer";
 export const metadata = {
   applicationName: "PartyEvent",
 
@@ -69,7 +69,7 @@ export default function RootLayout({ children }) {
 
       <body>
         {children}
-
+<Footer />
         <Script
           async
           id="google-adsense"
