@@ -1,6 +1,6 @@
 
 import { createClient } from "@supabase/supabase-js";
-
+export const dynamic = "force-dynamic";
 const SITE_URL = "https://partyeventsss.vercel.app";
 
 export default async function sitemap() {
