@@ -66,7 +66,7 @@ export default function PrivacyPolicy() {
       <h2>8. Contact</h2>
       <p>
         For privacy-related questions, contact us at:
-        [YOUR BUSINESS EMAIL]
+        [davidjohn121331d@gmail.com]
       </p>
     </main>
   );
