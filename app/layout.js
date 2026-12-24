@@ -20,7 +20,7 @@ export const metadata = {
   },
 
   verification: {
-    google: "5XNdQ9NcdgN5Mma5RxPuia11Ie0O74WTHZqgp6VchP8",
+    google:"pGN5kquPvOqpk2VlCg4o5weyYGf0UhA3SYkaXEBm2yE",
   },
 
   openGraph: {
